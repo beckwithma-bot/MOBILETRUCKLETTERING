@@ -38,6 +38,9 @@
     .svc h3{margin:0;font-size:20px;line-height:1.15}
     .svc p.svcNote{margin:0;font-size:13px;color:var(--muted);line-height:1.4}
     .svcImg{width:100%;height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block;background:#fff}
+    /* Inline SVG service art. Swap any of these for a real photo by replacing the
+       <svg class="svcArt"> block with <img class="svcImg" src="images/yourphoto.jpg" alt="..."> */
+    .svcArt{width:100%;height:160px;border-radius:12px;border:1px solid var(--line);display:block;background:var(--panel)}
     .howItWorksImg{width:100%;height:200px;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block;margin-top:14px}
     .price{color:#ff6a00!important;font-weight:1000;font-size:22px;text-shadow:0 0 6px rgba(255,106,0,.6),0 0 14px rgba(255,106,0,.4);animation:pricePulse 1.6s infinite}
     .price span{font-size:14px;color:#ffb07a!important;font-weight:800;margin-left:6px}
@@ -133,9 +136,15 @@
 
       <div class="svc">
         <h3>DOT Compliance Package</h3>
-        <img class="svcImg"
-          src="https://m.media-amazon.com/images/I/71E16ypuphL.jpg"
-          alt="USDOT truck door compliance lettering" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Truck door lettered with company name, USDOT number and GVWR markings">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="120" y="16" width="160" height="168" rx="8" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <rect x="136" y="30" width="128" height="48" rx="4" fill="#e5e7eb"/>
+          <rect x="240" y="88" width="22" height="7" rx="3.5" fill="#0b0b0c"/>
+          <text x="200" y="122" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0b0b0c">ABC TRUCKING</text>
+          <text x="200" y="145" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0b0b0c">USDOT 1234567</text>
+          <text x="200" y="166" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#51515a">GVWR 26,000 LBS</text>
+        </svg>
         <div class="price">$150 <span>starting</span></div>
         <p class="svcNote">Full regulation sticker set for your truck — USDOT, GVWR, and required markings.</p>
         <div class="pillRow">
@@ -146,9 +155,15 @@
 
       <div class="svc">
         <h3>Number Removal / Restrike</h3>
-        <img class="svcImg"
-          src="https://www.thervgeeks.com/wp-content/uploads/2022/07/cracked-and-peeling-rv-decals-IMG_9736-728x410.jpg.webp"
-          alt="Cracked and peeling old vinyl decal ready for removal" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Old USDOT number peeling off a truck door and replaced below with an updated number">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="120" y="16" width="160" height="168" rx="8" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <rect x="136" y="42" width="128" height="46" rx="3" fill="none" stroke="#c7ccd3" stroke-width="2" stroke-dasharray="6 4"/>
+          <text x="194" y="72" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#c7ccd3">USDOT 7654321</text>
+          <path d="M240 88 L264 88 L264 62 Q261 84 240 88 Z" fill="#e5e7eb" stroke="#0b0b0c" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M200 104 L200 126 M192 118 L200 127 L208 118" fill="none" stroke="#0b0b0c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="200" y="158" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#0b0b0c">USDOT 1234567</text>
+        </svg>
         <div class="price">$50 <span>starting</span></div>
         <p class="svcNote">Removing old USDOT numbers and replacing with updated info.</p>
         <div class="pillRow">
@@ -163,9 +178,15 @@
 
       <div class="svc">
         <h3>Company Name &amp; Logo</h3>
-        <img class="svcImg"
-          src="https://cdn.shopify.com/s/files/1/2076/2379/files/usdotdecalpositioning.jpg?v=1599079371"
-          alt="Truck door company name lettering" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Truck door with a company logo mark, business name and phone number applied">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="120" y="16" width="160" height="168" rx="8" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <rect x="136" y="30" width="128" height="46" rx="4" fill="#e5e7eb"/>
+          <circle cx="200" cy="108" r="21" fill="#0b0b0c"/>
+          <path d="M189 108 L197 116 L212 100" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="200" y="152" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#0b0b0c">ABC TRUCKING</text>
+          <text x="200" y="170" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#51515a">(951) 555-0100</text>
+        </svg>
         <div class="price">$150 <span>starting</span></div>
         <div class="pillRow">
           <span class="pill">Professional</span><span class="pill">Business</span><span class="pill">Door(s)</span>
@@ -175,9 +196,18 @@
 
       <div class="svc">
         <h3>Logo Design + Install</h3>
-        <img class="svcImg"
-          src="https://m.media-amazon.com/images/I/61z%2BC3KGqUL._AC_UF894%2C1000_QL80_.jpg"
-          alt="Logo and truck lettering example" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Logo proof on an artboard, then the approved logo installed on a truck door">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="26" y="42" width="140" height="118" rx="6" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <polygon points="96,68 118,106 74,106" fill="#0b0b0c"/>
+          <circle cx="96" cy="120" r="6" fill="#0b0b0c"/>
+          <text x="96" y="148" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#51515a">PROOF</text>
+          <path d="M186 100 L224 100 M215 91 L225 100 L215 109" fill="none" stroke="#0b0b0c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="246" y="30" width="128" height="140" rx="8" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <rect x="258" y="42" width="104" height="36" rx="4" fill="#e5e7eb"/>
+          <polygon points="310,96 330,128 290,128" fill="#0b0b0c"/>
+          <text x="310" y="152" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0c">INSTALLED</text>
+        </svg>
         <div class="price">$250 <span>starting</span></div>
         <p class="svcNote">We design your logo + cut + install. $75–$100 non-refundable design deposit upfront. 2 revisions included. Proof sent before production.</p>
         <div class="pillRow">
@@ -192,9 +222,17 @@
 
       <div class="svc">
         <h3>Trailer Lettering</h3>
-        <img class="svcImg"
-          src="https://i.etsystatic.com/31285329/r/il/b9381b/5748436222/il_fullxfull.5748436222_4hdu.jpg"
-          alt="Trailer with company lettering" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Side of a semi trailer lettered with company name, USDOT number and phone number">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="34" y="44" width="300" height="88" rx="4" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <text x="184" y="88" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#0b0b0c">ABC TRUCKING</text>
+          <text x="184" y="112" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#51515a">USDOT 1234567 • (951) 555-0100</text>
+          <rect x="52" y="132" width="264" height="10" fill="#0b0b0c"/>
+          <rect x="196" y="142" width="6" height="18" fill="#0b0b0c"/>
+          <circle cx="96" cy="156" r="14" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <circle cx="132" cy="156" r="14" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <circle cx="282" cy="156" r="14" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+        </svg>
         <div class="price">$200 <span>starting</span></div>
         <p class="svcNote">Company name, USDOT, phone, and custom text on trailers. Price depends on size and number of sides.</p>
         <div class="pillRow">
@@ -209,9 +247,16 @@
 
       <div class="svc">
         <h3>Storefront Vinyl Decals</h3>
-        <img class="svcImg"
-          src="https://m.media-amazon.com/images/I/51anfs03cyL._AC_UF894%2C1000_QL80_.jpg"
-          alt="Storefront window vinyl lettering" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Storefront window with vinyl open sign, business hours and phone number">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="40" y="26" width="320" height="26" fill="#0b0b0c"/>
+          <rect x="54" y="52" width="292" height="124" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <text x="200" y="86" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#0b0b0c">OPEN</text>
+          <line x1="106" y1="98" x2="294" y2="98" stroke="#e5e7eb" stroke-width="2"/>
+          <text x="200" y="122" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0c">MON – FRI  7A – 6P</text>
+          <text x="200" y="142" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0b0b0c">SAT  8A – 2P</text>
+          <text x="200" y="163" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#51515a">(951) 555-0100</text>
+        </svg>
         <div class="price">$120 <span>starting</span></div>
         <p class="svcNote">Business hours, open/close signs, window text, and door graphics for storefronts.</p>
         <div class="pillRow">
@@ -222,9 +267,17 @@
 
       <div class="svc">
         <h3>Custom Decals / Logos</h3>
-        <img class="svcImg"
-          src="https://staticecp.uprinting.com/6976/530x530/UP_CTS_Stickers_PDP_Image_C.jpg"
-          alt="Custom decal sticker sheet" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Sheet of custom vinyl decals cut to circle, hexagon and rounded rectangle shapes">
+          <rect width="400" height="200" fill="#f6f7f9"/>
+          <rect x="40" y="26" width="320" height="148" rx="4" fill="#fff" stroke="#0b0b0c" stroke-width="3"/>
+          <circle cx="102" cy="80" r="24" fill="#0b0b0c"/>
+          <circle cx="102" cy="80" r="31" fill="none" stroke="#c7ccd3" stroke-width="2" stroke-dasharray="5 4"/>
+          <polygon points="200,56 222,69 222,95 200,108 178,95 178,69" fill="#0b0b0c"/>
+          <polygon points="200,48 229,65 229,99 200,116 171,99 171,65" fill="none" stroke="#c7ccd3" stroke-width="2" stroke-dasharray="5 4"/>
+          <rect x="276" y="60" width="52" height="40" rx="8" fill="#0b0b0c"/>
+          <rect x="269" y="53" width="66" height="54" rx="12" fill="none" stroke="#c7ccd3" stroke-width="2" stroke-dasharray="5 4"/>
+          <text x="200" y="152" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1" fill="#0b0b0c">CUT TO ANY SHAPE</text>
+        </svg>
         <div class="price">$75 <span>starting</span></div>
         <p class="svcNote">Custom cut vinyl decals in any shape, size, or color. Great for branding, bumpers, equipment.</p>
         <div class="pillRow">
@@ -235,9 +288,15 @@
 
       <div class="svc">
         <h3>Reflective / Night-Visible Lettering</h3>
-        <img class="svcImg"
-          src="https://customvinyllettering.net/images/glossary/Reflective-4.jpg"
-          alt="Reflective vinyl lettering sample" />
+        <svg class="svcArt" viewBox="0 0 400 200" role="img" aria-label="Truck at night with reflective white lettering and a high-visibility stripe">
+          <rect width="400" height="200" fill="#0b0b0c"/>
+          <rect x="40" y="50" width="300" height="84" rx="4" fill="#151517" stroke="#3a3a40" stroke-width="2"/>
+          <text x="190" y="94" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#fff">ABC TRUCKING</text>
+          <rect x="40" y="118" width="300" height="8" fill="#fff" opacity=".9"/>
+          <circle cx="100" cy="150" r="14" fill="#151517" stroke="#3a3a40" stroke-width="2"/>
+          <circle cx="288" cy="150" r="14" fill="#151517" stroke="#3a3a40" stroke-width="2"/>
+          <text x="194" y="180" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#8a8a92">VISIBLE AT NIGHT</text>
+        </svg>
         <div class="price">$100 <span>starting</span></div>
         <p class="svcNote">Reflective vinyl lettering — high-visibility for trucks running nights or early mornings.</p>
         <div class="pillRow">
